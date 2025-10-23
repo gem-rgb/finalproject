@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/icon"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NevoishBeta"
+        tools:targetApi="31">
+        <activity
+            android:name=".recyclerview_datapopup"
+            android:exported="false"
+            android:theme="@style/Theme.signupmain"/>
+        <activity
+            android:name=".service_display"
+            android:exported="false"
+            android:theme="@style/Theme.signupmain" />
+        <activity
+            android:name=".JobUploadArea"
+            android:exported="false"
+            android:theme="@style/Theme.signupmain" />
+        <activity
+            android:name=".Jobappmain"
+            android:exported="false"
+            android:theme="@style/Theme.signupmain" />
+        <activity
+            android:name=".EmailSignup"
+            android:exported="false"
+            android:theme="@style/Theme.signupmain" />
+        <activity
+            android:name=".MyHome"
+            android:exported="false"
+            android:theme="@style/Theme.signupmain" />
+        <activity
+            android:name=".Nevoish"
+            android:exported="false"
+            android:theme="@style/Theme.signupmain" />
+        <activity
+            android:name=".signupactivity"
+            android:exported="false"
+            android:theme="@style/Theme.signupmain" />
+        <activity
+            android:name=".loginactivity"
+            android:exported="false"
+            android:theme="@style/Theme.signupmain" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.mainactivity" />
+        <activity
+            android:name=".splash"
+            android:exported="true"
+            android:theme="@style/Theme.splash_anim">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
